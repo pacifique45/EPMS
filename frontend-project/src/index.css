@@ -1,0 +1,463 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ========== ANIMATED BACKGROUND COLORS ========== */
+
+/* Moving Mixed Colors Animation - Blue to Purple to Pink */
+@keyframes move-bg {
+  0% {
+    background-position: 0% 50%;
+  }
+  25% {
+    background-position: 50% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  75% {
+    background-position: 50% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-move-bg {
+  animation: move-bg 8s ease infinite;
+  background: linear-gradient(135deg, 
+    #3b82f6 0%, 
+    #8b5cf6 25%, 
+    #ec4899 50%, 
+    #8b5cf6 75%, 
+    #3b82f6 100%);
+  background-size: 300% 300%;
+}
+
+/* Vibrant Moving Colors Animation - Rainbow Effect */
+@keyframes vibrant-bg {
+  0% {
+    background-position: 0% 0%;
+  }
+  25% {
+    background-position: 100% 0%;
+  }
+  50% {
+    background-position: 100% 100%;
+  }
+  75% {
+    background-position: 0% 100%;
+  }
+  100% {
+    background-position: 0% 0%;
+  }
+}
+
+.animate-vibrant-bg {
+  animation: vibrant-bg 10s ease infinite;
+  background: linear-gradient(270deg, 
+    #ff0000, 
+    #ff7700, 
+    #ffdd00, 
+    #00ff00, 
+    #0000ff, 
+    #4b0082, 
+    #9400d3,
+    #ff0000);
+  background-size: 400% 400%;
+}
+
+/* Pastel Moving Colors Animation - Soft Elegant */
+@keyframes pastel-bg {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-pastel-bg {
+  animation: pastel-bg 12s ease infinite;
+  background: linear-gradient(135deg, 
+    #667eea 0%, 
+    #764ba2 25%, 
+    #f093fb 50%, 
+    #f5576c 75%, 
+    #667eea 100%);
+  background-size: 300% 300%;
+}
+
+/* Simple Gradient Animation */
+@keyframes gradient-simple {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-gradient-simple {
+  background-size: 200% 200%;
+  animation: gradient-simple 5s ease infinite;
+}
+
+/* ========== FLOATING BUBBLES ANIMATIONS ========== */
+
+@keyframes float-1 {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.3;
+  }
+  25% {
+    transform: translate(20%, 10%) scale(1.1);
+    opacity: 0.4;
+  }
+  50% {
+    transform: translate(10%, 20%) scale(0.9);
+    opacity: 0.2;
+  }
+  75% {
+    transform: translate(-10%, 15%) scale(1.05);
+    opacity: 0.35;
+  }
+}
+
+.animate-float-1 {
+  animation: float-1 15s ease-in-out infinite;
+  top: 10%;
+  left: 5%;
+}
+
+@keyframes float-2 {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.25;
+  }
+  33% {
+    transform: translate(-15%, 20%) scale(1.15);
+    opacity: 0.4;
+  }
+  66% {
+    transform: translate(15%, -10%) scale(0.85);
+    opacity: 0.2;
+  }
+}
+
+.animate-float-2 {
+  animation: float-2 18s ease-in-out infinite;
+  bottom: 10%;
+  right: 5%;
+}
+
+@keyframes float-3 {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.2;
+  }
+  50% {
+    transform: translate(25%, -15%) scale(1.2);
+    opacity: 0.35;
+  }
+}
+
+.animate-float-3 {
+  animation: float-3 20s ease-in-out infinite;
+  top: 30%;
+  right: 15%;
+}
+
+@keyframes float-4 {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.15;
+  }
+  40% {
+    transform: translate(-20%, -20%) scale(1.1);
+    opacity: 0.3;
+  }
+  80% {
+    transform: translate(10%, 15%) scale(0.9);
+    opacity: 0.2;
+  }
+}
+
+.animate-float-4 {
+  animation: float-4 22s ease-in-out infinite;
+  bottom: 20%;
+  left: 15%;
+}
+
+/* ========== DARK MODE STYLES ========== */
+
+.dark {
+  background-color: #1a1a1a;
+}
+
+.dark .bg-white {
+  background-color: #2d2d2d !important;
+}
+
+.dark .bg-gray-50,
+.dark .bg-gray-100 {
+  background-color: #242424 !important;
+}
+
+.dark .text-gray-600,
+.dark .text-gray-700,
+.dark .text-gray-800,
+.dark .text-gray-900 {
+  color: #e0e0e0 !important;
+}
+
+.dark .text-gray-500 {
+  color: #a0a0a0 !important;
+}
+
+.dark .border,
+.dark .border-gray-200,
+.dark .border-gray-300 {
+  border-color: #404040 !important;
+}
+
+.dark .shadow,
+.dark .shadow-sm,
+.dark .shadow-lg {
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.3) !important;
+}
+
+.dark input,
+.dark select,
+.dark textarea {
+  background-color: #333333 !important;
+  border-color: #555555 !important;
+  color: #ffffff !important;
+}
+
+.dark input:focus,
+.dark select:focus,
+.dark textarea:focus {
+  border-color: #3b82f6 !important;
+  outline: none !important;
+}
+
+/* ========== COMPACT MODE STYLES ========== */
+
+.compact-mode .p-6 {
+  padding: 1rem !important;
+}
+
+.compact-mode .mb-6 {
+  margin-bottom: 1rem !important;
+}
+
+.compact-mode .gap-6 {
+  gap: 1rem !important;
+}
+
+.compact-mode .p-4 {
+  padding: 0.75rem !important;
+}
+
+/* ========== DISABLE ANIMATIONS ========== */
+
+.disable-animations * {
+  animation: none !important;
+  transition: none !important;
+}
+
+/* ========== FONT SIZE OVERRIDES ========== */
+
+html {
+  font-size: 16px;
+}
+
+/* ========== SMOOTH TRANSITIONS ========== */
+
+* {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.2s ease;
+}
+
+/* ========== CUSTOM SCROLLBAR ========== */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* ========== FOCUS STYLES ========== */
+
+input:focus, 
+button:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+}
+
+/* ========== LOADING SPINNER ANIMATION ========== */
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+/* ========== CARD HOVER EFFECTS ========== */
+
+.bg-white\/90,
+.bg-white\/95,
+.bg-white\/80 {
+  transition: all 0.3s ease;
+}
+
+.bg-white\/90:hover,
+.bg-white\/95:hover,
+.bg-white\/80:hover {
+  transform: translateY(-2px);
+}
+
+/* ========== BACKDROP BLUR UTILITIES ========== */
+
+.backdrop-blur-sm {
+  backdrop-filter: blur(4px);
+}
+
+.backdrop-blur-md {
+  backdrop-filter: blur(8px);
+}
+
+.backdrop-blur-lg {
+  backdrop-filter: blur(12px);
+}
+
+/* ========== PASSWORD VISIBILITY TOGGLE ========== */
+
+.input-field.pr-10 {
+  padding-right: 2.5rem;
+}
+
+/* ========== BUTTON WITH ICON ========== */
+
+.btn-primary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+/* ========== DEMO ACCOUNT BOX ========== */
+
+.bg-gray-50 {
+  background-color: #f9fafb;
+}
+
+.dark .bg-gray-50 {
+  background-color: #1f2937;
+}
+
+/* ========== BORDER TOP FOR DEMO SECTION ========== */
+
+.border-t {
+  border-top-width: 1px;
+}
+
+.border-gray-200 {
+  border-color: #e5e7eb;
+}
+
+.dark .border-gray-200 {
+  border-color: #374151;
+}
+
+/* ========== ADDITIONAL UTILITIES ========== */
+
+/* Gradient text utility */
+.gradient-text {
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6, #ec4899);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Glass morphism effect */
+.glass-effect {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.dark .glass-effect {
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Shimmer animation for loading */
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 2s infinite;
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 1000px 100%;
+}
+
+/* Pulse animation */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Bounce animation */
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(-25%);
+    animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+  }
+  50% {
+    transform: translateY(0);
+    animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+  }
+}
+
+.animate-bounce {
+  animation: bounce 1s infinite;
+}
